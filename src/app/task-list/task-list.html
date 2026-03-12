@@ -1,0 +1,13 @@
+<div class="task-container">
+<h2>Task Manager</h2>
+
+<input type="text" [(ngModel)]="newTask" placeholder="Enter Task">
+<button (click)="addTask()">Add Task</button>
+
+<ul>
+  <li *ngFor="let task of tasks;let taskIndex=index ">
+    {{ task }}
+   <button (click)="deleteTask(taskIndex)" class="delete-btn">Delete</button>
+  </li>
+</ul>
+</div>
